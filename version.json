@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
-  "mensaje": "Nuevo: cajeros con su propio PIN, cobro guiado con la terminal de tarjeta (Mercado Pago) y, desde esta versión, actualizaciones con un solo botón. Al terminar la descarga abra el archivo; si Windows muestra un aviso, toque «Más información» y «Ejecutar de todas formas». Sus datos se conservan.",
-  "url_descarga": "https://github.com/aaronescamilla/actualizador-lavanderia/releases/download/v1.8.0/Instalar_LavanderiaPRO_1.8.0.exe",
-  "sha256": "189a5979d6ce588402ec751631c4fa43acf3fb30924033fee6dbabed34bbcaaa",
-  "firma": "dtZf63kiSUx0jHc88nAb8j2SSNMkb3hjPnGZzFpgKjJ9pfi1qWbeRSVVh4pzAkYvaNC4mNbrGT39x7Pv9M88Dw=="
+  "version": "1.9.0",
+  "mensaje": "Nuevo: cobro automático con Mercado Pago Point Smart (el monto llega solo a la terminal), pantalla principal renovada, el ticket muestra lo que se cobra y el peso de la báscula, y el logo impreso sale centrado. Toque «Actualizar ahora»: el programa se cierra, se actualiza y vuelve a abrir solo. Sus datos se conservan.",
+  "url_descarga": "https://github.com/aaronescamilla/actualizador-lavanderia/releases/download/v1.9.0/Instalar_LavanderiaPRO_1.9.0.exe",
+  "sha256": "8ae8357eebbcf8363c59d7f4755ba732a37539166dbde982e7fe4b8a51c44ecc",
+  "firma": "iXCbcobv9PSvxeiTs6dB2LwY5TMJLROK1MOMeZzlmqxvp1hReG07SwlKVf5oNQqxN/d8RaxqlpZq4bVV8ybaDg=="
 }
