@@ -1,7 +1,7 @@
 {
-  "version": "1.9.0",
-  "mensaje": "Nuevo: cobro automático con Mercado Pago Point Smart (el monto llega solo a la terminal), pantalla principal renovada, el ticket muestra lo que se cobra y el peso de la báscula, y el logo impreso sale centrado. Toque «Actualizar ahora»: el programa se cierra, se actualiza y vuelve a abrir solo. Sus datos se conservan.",
-  "url_descarga": "https://github.com/aaronescamilla/actualizador-lavanderia/releases/download/v1.9.0/Instalar_LavanderiaPRO_1.9.0.exe",
-  "sha256": "8ae8357eebbcf8363c59d7f4755ba732a37539166dbde982e7fe4b8a51c44ecc",
-  "firma": "iXCbcobv9PSvxeiTs6dB2LwY5TMJLROK1MOMeZzlmqxvp1hReG07SwlKVf5oNQqxN/d8RaxqlpZq4bVV8ybaDg=="
+  "version": "1.10.0",
+  "mensaje": "Nuevo: copia automática de su información en la nube o en una memoria USB, pantalla de descanso, modo oscuro sin fallas, horario con reloj, más preguntas de seguridad y ayuda si olvida el PIN. Toque «Actualizar ahora»: el programa se cierra, se actualiza y vuelve a abrir solo. Sus datos se conservan.",
+  "url_descarga": "https://github.com/aaronescamilla/actualizador-lavanderia/releases/download/v1.10.0/Instalar_LavanderiaPRO_1.10.0.exe",
+  "sha256": "9b90e289eab0c26d452f3c536d9213d799aaf398e4b9a2e4cf0e935ae4002dd1",
+  "firma": "7K+h6Mh2oVzyy96vveUN+vixzQtXqrZbIFNTNxpBoZc7F36XCgbBYcV9dtNqW4F1FcYaaSrj6PsuSF1dnvRXBg=="
 }
