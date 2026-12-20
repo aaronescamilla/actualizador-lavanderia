@@ -1,7 +1,7 @@
 {
-  "version": "1.10.1",
-  "mensaje": "Menú Admin ordenado y con buscador, proveedores (planchaduría, tintorería) y apartados en el corte, promoción por paquete, modo práctica y saludo al abrir.",
-  "url_descarga": "https://github.com/aaronescamilla/actualizador-lavanderia/releases/download/v1.10.1/Instalar_LavanderiaPRO_1.10.1.exe",
-  "sha256": "33af3f9879128399dc9cffd630815425ef4e0c92ff708c1c4d04fdb0861ae2c7",
-  "firma": "9eAIpTi0B6YmyUx2o6Wo5AUn9cJ3gjmNDtaZzBW/rSkf7nmT3aA2DHmocLQDDXhnf4HFfCCoXF9Lzw7gnZ2HCA=="
+  "version": "1.10.2",
+  "mensaje": "Corrección: el aviso de versión nueva ya no queda escondido detrás de «¿Quién atiende?». Incluye todo lo de la 1.10.1.",
+  "url_descarga": "https://github.com/aaronescamilla/actualizador-lavanderia/releases/download/v1.10.2/Instalar_LavanderiaPRO_1.10.2.exe",
+  "sha256": "96fd5cb0c6d7706ea6b541b1675a63913bef29741695e906f4b58ad3ae97d659",
+  "firma": "+SDf2Qmj6KUhuJxxuq+jUUzxrk37ycLbADFxu1MUaAsG3t4XNe6FcE1sfnVrHw+Lvw+VJDwYXmh03zmPQpK2Ag=="
 }
