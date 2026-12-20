@@ -1,7 +1,7 @@
 {
-  "version": "1.10.0",
-  "mensaje": "Nuevo: copia automática de su información en la nube o en una memoria USB, pantalla de descanso, modo oscuro sin fallas, horario con reloj, más preguntas de seguridad y ayuda si olvida el PIN. Toque «Actualizar ahora»: el programa se cierra, se actualiza y vuelve a abrir solo. Sus datos se conservan.",
-  "url_descarga": "https://github.com/aaronescamilla/actualizador-lavanderia/releases/download/v1.10.0/Instalar_LavanderiaPRO_1.10.0.exe",
-  "sha256": "9b90e289eab0c26d452f3c536d9213d799aaf398e4b9a2e4cf0e935ae4002dd1",
-  "firma": "7K+h6Mh2oVzyy96vveUN+vixzQtXqrZbIFNTNxpBoZc7F36XCgbBYcV9dtNqW4F1FcYaaSrj6PsuSF1dnvRXBg=="
+  "version": "1.10.1",
+  "mensaje": "Menú Admin ordenado y con buscador, proveedores (planchaduría, tintorería) y apartados en el corte, promoción por paquete, modo práctica y saludo al abrir.",
+  "url_descarga": "https://github.com/aaronescamilla/actualizador-lavanderia/releases/download/v1.10.1/Instalar_LavanderiaPRO_1.10.1.exe",
+  "sha256": "33af3f9879128399dc9cffd630815425ef4e0c92ff708c1c4d04fdb0861ae2c7",
+  "firma": "9eAIpTi0B6YmyUx2o6Wo5AUn9cJ3gjmNDtaZzBW/rSkf7nmT3aA2DHmocLQDDXhnf4HFfCCoXF9Lzw7gnZ2HCA=="
 }
