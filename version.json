@@ -1,7 +1,7 @@
 {
-  "version": "1.10.2",
-  "mensaje": "Corrección: el aviso de versión nueva ya no queda escondido detrás de «¿Quién atiende?». Incluye todo lo de la 1.10.1.",
-  "url_descarga": "https://github.com/aaronescamilla/actualizador-lavanderia/releases/download/v1.10.2/Instalar_LavanderiaPRO_1.10.2.exe",
-  "sha256": "96fd5cb0c6d7706ea6b541b1675a63913bef29741695e906f4b58ad3ae97d659",
-  "firma": "+SDf2Qmj6KUhuJxxuq+jUUzxrk37ycLbADFxu1MUaAsG3t4XNe6FcE1sfnVrHw+Lvw+VJDwYXmh03zmPQpK2Ag=="
+  "version": "1.10.3",
+  "mensaje": "Ahora el programa le avisa a su proveedor si algo falla, para corregirlo rápido (sin mandar ventas ni datos de clientes). Incluye el aviso de privacidad y un aviso opcional para sus clientes en el ticket.",
+  "url_descarga": "https://github.com/aaronescamilla/actualizador-lavanderia/releases/download/v1.10.3/Instalar_LavanderiaPRO_1.10.3.exe",
+  "sha256": "5a6a3476b8174c147478262c58af07dafcd5c54eb8cf659659a371ed13baa0ed",
+  "firma": "0XIHS5bcXwb6/FG49RXk5qDCFMZwWppKdZatD6707LaDO7frNmBepSrAiQ8ZFMhbEU8rU76ecQvZ3DtaL3n8Cg=="
 }
