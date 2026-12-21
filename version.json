@@ -1,7 +1,7 @@
 {
-  "version": "1.10.3",
-  "mensaje": "Ahora el programa le avisa a su proveedor si algo falla, para corregirlo rápido (sin mandar ventas ni datos de clientes). Incluye el aviso de privacidad y un aviso opcional para sus clientes en el ticket.",
-  "url_descarga": "https://github.com/aaronescamilla/actualizador-lavanderia/releases/download/v1.10.3/Instalar_LavanderiaPRO_1.10.3.exe",
-  "sha256": "5a6a3476b8174c147478262c58af07dafcd5c54eb8cf659659a371ed13baa0ed",
-  "firma": "0XIHS5bcXwb6/FG49RXk5qDCFMZwWppKdZatD6707LaDO7frNmBepSrAiQ8ZFMhbEU8rU76ecQvZ3DtaL3n8Cg=="
+  "version": "1.10.4",
+  "mensaje": "Kalli Software: la marca llega al programa, al instalador y al manual. Mejoras internas para que las próximas versiones salgan más rápido y con menos errores.",
+  "url_descarga": "https://github.com/aaronescamilla/actualizador-lavanderia/releases/download/v1.10.4/Instalar_LavanderiaPRO_1.10.4.exe",
+  "sha256": "9a2dabada6bb281f92c7e5aadd153a64007268604091cda71d46635db727cbb8",
+  "firma": "bHJNEIf5n1J4emT/pH8SjLzcO2MNa9OqbdjPEUC+4UHad4Id4H4Vj1yZhWIroS2rlzmr77cfW/mwpAQQ3ZGAAA=="
 }
